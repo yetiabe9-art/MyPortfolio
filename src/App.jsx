@@ -7,7 +7,7 @@ import './App.css'
 import Services from './Componets/Services'
 import Myskills from './Componets/Myskills'
 import Projects from './Componets/Projects'
-import Contact from './Componets/contact'
+import Contact from './Componets/Contact'
 import Footer from './Componets/Footer'
 
 
