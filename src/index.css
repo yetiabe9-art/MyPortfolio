@@ -1,0 +1,12 @@
+h1{
+  color: aliceblue;
+  background-color: black;
+  display: flex ;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px;
+}
+
+body{
+  padding: 1 rem;
+}
