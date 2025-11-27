@@ -1,5 +1,5 @@
 import React from 'react'
-import Capture from '../assets/Capture.PNG'
+import Capture from '../assets/Capture.png'
 
 function Projects() {
   return (
