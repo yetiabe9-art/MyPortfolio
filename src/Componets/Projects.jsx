@@ -8,7 +8,7 @@ function Projects() {
         <h1> Projects</h1>
         <div id='containers'>
             <div className='projectall'>
-                <a href="https://note-frontend-git-main-yetiabe9-arts-projects.vercel.app/"><img style={{width:"18rem",height:"18rem"}} src={Capture} alt=""  /> </a>
+                <a href="https://note-frontend-git-main-yetiabe9-arts-projects.vercel.app/"><img style={{width:"18rem",height:"18rem"}} src={Capture} alt=""  loading='lazy'/> </a>
              
             </div>
             

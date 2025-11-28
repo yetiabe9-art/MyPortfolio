@@ -1,15 +1,16 @@
 import React from 'react'
 import Myphoto from '../assets/Myphoto.jpg'
 import Code from '../assets/Code.jpg'
+import Capture from '../assets/Capture.JPG'
 
 function Home() {
   return (
     <div>
       <div>
-       <img id='codepicture' src={Code} alt="" />
+       <img id='codepicture' src={Code}  alt="" loading='lazy'/>
       </div>
         <div id='container'>      
-      <img id='picture' src= {Myphoto} alt="" />
+      <img id='picture' src= {Myphoto} alt="" loading='lazy' />
         
       <h2>Hi, I'm Yetmwork </h2>
       <div>

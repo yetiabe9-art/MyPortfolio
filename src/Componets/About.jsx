@@ -30,7 +30,6 @@ My approach combines technical excellence with creative problem-solving to deliv
     <h3> My Education and certificates</h3>
     <div id='conte'>
      <div className='conteall'> 
-      <img style={{width:"200px",height:"100px"}} src={Photod} alt="" /> 
         <h3> Bachelor of Electrical <br />and computer Engineering (Computer Steam)</h3>
         <p>Debre Berhan University</p>
         <p> July 18, 2023</p>
@@ -38,7 +37,6 @@ My approach combines technical excellence with creative problem-solving to deliv
     </div>
     <div className='conteall'> 
       <a href="">
-        <img style={{width:"200px",height:"100px"}} src={yeti} alt="" /> 
         </a> 
         <h3> Full Stack Development (MERN)</h3>
         <p>Qemer Technology ,Addis Ababa</p>
